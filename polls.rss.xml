@@ -6,7 +6,27 @@
     <description>hello</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 06:02:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:06:04 +0000</lastBuildDate>
+    <item>
+      <title>10404 Pres IV CLUSTER17 Politico 30 novembre</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2026-11-30 12:41:57+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2026-11-30 13:32:34&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">10404 Pres IV CLUSTER17 Politico 30 novembre</guid>
+      <pubDate>Mon, 30 Nov 2026 13:32:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>10402 Pres popularite executif CSA JDD 28 novembre</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10402-pres-popularite-executif-csa-jdd-28-novembre.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2026-11-26 10:23:55+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2026-11-30 10:16:19&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">10402 Pres popularite executif CSA JDD 28 novembre</guid>
+      <pubDate>Mon, 30 Nov 2026 10:16:19 +0000</pubDate>
+    </item>
     <item>
       <title>10403 Pres barometre confiance politique TOLUNA HARRIS INTERACTIVE 27 novembre</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10403-pres-barometre-confiance-politique-toluna-harris-interactive-27-novembre.pdf</link>
@@ -7588,16 +7608,6 @@
       <pubDate>Fri, 08 Jul 2022 15:57:50 +0000</pubDate>
     </item>
     <item>
-      <title>9493 OW pour CNEWS - 23 mars - Vague 24</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9493-ow-pour-cnews-23-mars-vague-24.pdf</link>
-      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-23 14:42:38+00:00&lt;/li&gt;
-&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:49&lt;/li&gt;
-&lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9493 OW pour CNEWS - 23 mars - Vague 24</guid>
-      <pubDate>Fri, 08 Jul 2022 15:57:49 +0000</pubDate>
-    </item>
-    <item>
       <title>9492 Ipsos Le Parisien Aujourd'hui en France - France Info – Vague 10 - 23 mars</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9492-ipsos-le-parisien-aujourd-hui-en-france-france-info-vague-10-23-mars.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
@@ -7605,6 +7615,16 @@
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:49&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
       <guid isPermaLink="false">9492 Ipsos Le Parisien Aujourd'hui en France - France Info – Vague 10 - 23 mars</guid>
+      <pubDate>Fri, 08 Jul 2022 15:57:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>9493 OW pour CNEWS - 23 mars - Vague 24</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9493-ow-pour-cnews-23-mars-vague-24.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-23 14:42:38+00:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:49&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">9493 OW pour CNEWS - 23 mars - Vague 24</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:49 +0000</pubDate>
     </item>
     <item>
@@ -7808,16 +7828,6 @@
       <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
     </item>
     <item>
-      <title>9470 RDP ifop PM 17 mars</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9470-rdp-ifop-pm-17-mars.pdf</link>
-      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-17 14:57:15+01:00&lt;/li&gt;
-&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:46&lt;/li&gt;
-&lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9470 RDP ifop PM 17 mars</guid>
-      <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
-    </item>
-    <item>
       <title>9471 P Bva Orange et RTL Le 18 mars</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9471-p-bva-orange-et-rtl-le-18-mars.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
@@ -7825,6 +7835,16 @@
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:46&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
       <guid isPermaLink="false">9471 P Bva Orange et RTL Le 18 mars</guid>
+      <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>9470 RDP ifop PM 17 mars</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9470-rdp-ifop-pm-17-mars.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-17 14:57:15+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:46&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">9470 RDP ifop PM 17 mars</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
     </item>
     <item>
@@ -8338,13 +8358,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:39 +0000</pubDate>
     </item>
     <item>
-      <title>9415 Cluster17 Le 3 mars</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9415-cluster17-le-3-mars.pdf</link>
+      <title>9415 Avertissement</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9415-avertissement.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-03 10:37:18+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-04 12:53:35+00:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:38&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9415 Cluster17 Le 3 mars</guid>
+      <guid isPermaLink="false">9415 Avertissement</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:38 +0000</pubDate>
     </item>
     <item>
@@ -8368,13 +8388,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:38 +0000</pubDate>
     </item>
     <item>
-      <title>9415 Avertissement</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9415-avertissement.pdf</link>
+      <title>9415 Cluster17 Le 3 mars</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9415-cluster17-le-3-mars.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-04 12:53:35+00:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-03 10:37:18+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:38&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9415 Avertissement</guid>
+      <guid isPermaLink="false">9415 Cluster17 Le 3 mars</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:38 +0000</pubDate>
     </item>
     <item>
@@ -8818,13 +8838,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:32 +0000</pubDate>
     </item>
     <item>
-      <title>9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9664-opinionway-kea-partners-les-echos-radio-classique-2-juin.pdf</link>
+      <title>9326 RDP Ifop PM 31 janvier</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9326-rdp-ifop-pm-31-janvier.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-06-02 07:45:39+00:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-31 15:15:38+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</guid>
+      <guid isPermaLink="false">9326 RDP Ifop PM 31 janvier</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
@@ -8848,13 +8868,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
-      <title>9326 RDP Ifop PM 31 janvier</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9326-rdp-ifop-pm-31-janvier.pdf</link>
+      <title>9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9664-opinionway-kea-partners-les-echos-radio-classique-2-juin.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-31 15:15:38+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-06-02 07:45:39+00:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9326 RDP Ifop PM 31 janvier</guid>
+      <guid isPermaLink="false">9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
@@ -9298,13 +9318,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
-      <title>9284 RDP Ifop-Fiducial Paris Match </title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9284-rdp-ifop-fiducial-paris-match.pdf</link>
+      <title>9283 RPW  OW - Kea - Les Echos- radio Classique -  Notice à la Commission des  sondages - 10 janvier</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9283-rpw-ow-kea-les-echos-radio-classique-notice-a-la-commission-des-sondages-10-janvier.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-10 16:01:15+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-10 11:27:05+00:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:25&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9284 RDP Ifop-Fiducial Paris Match </guid>
+      <guid isPermaLink="false">9283 RPW  OW - Kea - Les Echos- radio Classique -  Notice à la Commission des  sondages - 10 janvier</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
@@ -9318,13 +9338,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
-      <title>9283 RPW  OW - Kea - Les Echos- radio Classique -  Notice à la Commission des  sondages - 10 janvier</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9283-rpw-ow-kea-les-echos-radio-classique-notice-a-la-commission-des-sondages-10-janvier.pdf</link>
+      <title>9284 RDP Ifop-Fiducial Paris Match </title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9284-rdp-ifop-fiducial-paris-match.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-10 11:27:05+00:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-10 16:01:15+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:25&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9283 RPW  OW - Kea - Les Echos- radio Classique -  Notice à la Commission des  sondages - 10 janvier</guid>
+      <guid isPermaLink="false">9284 RDP Ifop-Fiducial Paris Match </guid>
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
