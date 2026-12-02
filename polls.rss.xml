@@ -6,7 +6,17 @@
     <description>hello</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 06:06:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:04:19 +0000</lastBuildDate>
+    <item>
+      <title>10405 Pres IV IFOP 1er decembre</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2026-12-01 17:54:57+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2026-12-01 19:28:59&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">10405 Pres IV IFOP 1er decembre</guid>
+      <pubDate>Tue, 01 Dec 2026 19:28:59 +0000</pubDate>
+    </item>
     <item>
       <title>10404 Pres IV CLUSTER17 Politico 30 novembre</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf</link>
@@ -8838,13 +8848,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:32 +0000</pubDate>
     </item>
     <item>
-      <title>9326 RDP Ifop PM 31 janvier</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9326-rdp-ifop-pm-31-janvier.pdf</link>
+      <title>9665  Sagis 2022 06 06 législatives Circ 5 Ré union</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9665-sagis-2022-06-06-legislatives-circ-5-re-union.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-31 15:15:38+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-06-07 09:57:55+04:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9326 RDP Ifop PM 31 janvier</guid>
+      <guid isPermaLink="false">9665  Sagis 2022 06 06 législatives Circ 5 Ré union</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
@@ -8888,13 +8898,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
-      <title>9665  Sagis 2022 06 06 législatives Circ 5 Ré union</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9665-sagis-2022-06-06-legislatives-circ-5-re-union.pdf</link>
+      <title>9326 RDP Ifop PM 31 janvier</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9326-rdp-ifop-pm-31-janvier.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-06-07 09:57:55+04:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-31 15:15:38+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9665  Sagis 2022 06 06 législatives Circ 5 Ré union</guid>
+      <guid isPermaLink="false">9326 RDP Ifop PM 31 janvier</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
@@ -9308,13 +9318,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
-      <title>9285 P cluster 17 Marianne</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9285-p-cluster-17-marianne.pdf</link>
+      <title>9284 RDP Ifop-Fiducial Paris Match </title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9284-rdp-ifop-fiducial-paris-match.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-11 23:49:42+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-10 16:01:15+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:25&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9285 P cluster 17 Marianne</guid>
+      <guid isPermaLink="false">9284 RDP Ifop-Fiducial Paris Match </guid>
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
@@ -9338,13 +9348,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
-      <title>9284 RDP Ifop-Fiducial Paris Match </title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9284-rdp-ifop-fiducial-paris-match.pdf</link>
+      <title>9285 P cluster 17 Marianne</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9285-p-cluster-17-marianne.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-10 16:01:15+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-11 23:49:42+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:25&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9284 RDP Ifop-Fiducial Paris Match </guid>
+      <guid isPermaLink="false">9285 P cluster 17 Marianne</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
