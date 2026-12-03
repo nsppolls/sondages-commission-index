@@ -6,7 +6,27 @@
     <description>hello</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 06:04:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:04:11 +0000</lastBuildDate>
+    <item>
+      <title>10407 Pres Barometre politique VERIAN Le Figaro magazine 2 decembre</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2026-11-30 16:24:53+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2026-12-02 17:43:35&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">10407 Pres Barometre politique VERIAN Le Figaro magazine 2 decembre</guid>
+      <pubDate>Wed, 02 Dec 2026 17:43:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>10406 Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2026-12-02 10:33:12+00:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2026-12-02 12:26:35&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">10406 Pres Barometre de l'election Vague 1 OPINIONWAY 2 décembre</guid>
+      <pubDate>Wed, 02 Dec 2026 12:26:35 +0000</pubDate>
+    </item>
     <item>
       <title>10405 Pres IV IFOP 1er decembre</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf</link>
@@ -2558,16 +2578,6 @@
       <pubDate>Wed, 18 Mar 2026 16:56:39 +0000</pubDate>
     </item>
     <item>
-      <title>10153 b Mun Sociologie des absentionnistes IPSOS BVA France TV 15 mars</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/mars/10153-b-mun-sociologie-des-absentionnistes-ipsos-bva-france-tv-15-mars.pdf</link>
-      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2026-03-15 17:17:50+01:00&lt;/li&gt;
-&lt;li&gt;date d'upload du fichier pdf : 2026-03-16 12:10:08&lt;/li&gt;
-&lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">10153 b Mun Sociologie des absentionnistes IPSOS BVA France TV 15 mars</guid>
-      <pubDate>Mon, 16 Mar 2026 12:10:08 +0000</pubDate>
-    </item>
-    <item>
       <title>10153 a Mun Comprendre le vote IPSOS BVA France TV 15 mars</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/mars/10153-a-mun-comprendre-le-vote-ipsos-bva-france-tv-15-mars.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
@@ -2575,6 +2585,16 @@
 &lt;li&gt;date d'upload du fichier pdf : 2026-03-16 12:10:08&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
       <guid isPermaLink="false">10153 a Mun Comprendre le vote IPSOS BVA France TV 15 mars</guid>
+      <pubDate>Mon, 16 Mar 2026 12:10:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>10153 b Mun Sociologie des absentionnistes IPSOS BVA France TV 15 mars</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2026/mars/10153-b-mun-sociologie-des-absentionnistes-ipsos-bva-france-tv-15-mars.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2026-03-15 17:17:50+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2026-03-16 12:10:08&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">10153 b Mun Sociologie des absentionnistes IPSOS BVA France TV 15 mars</guid>
       <pubDate>Mon, 16 Mar 2026 12:10:08 +0000</pubDate>
     </item>
     <item>
@@ -7618,13 +7638,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:50 +0000</pubDate>
     </item>
     <item>
-      <title>9492 Ipsos Le Parisien Aujourd'hui en France - France Info – Vague 10 - 23 mars</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9492-ipsos-le-parisien-aujourd-hui-en-france-france-info-vague-10-23-mars.pdf</link>
+      <title>9491 OpinionWay - Kea Partners - Les Echos - Radio Classique - 23 mars</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9491-opinionway-kea-partners-les-echos-radio-classique-23-mars.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-23 14:24:07+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-23 11:06:21+00:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:49&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9492 Ipsos Le Parisien Aujourd'hui en France - France Info – Vague 10 - 23 mars</guid>
+      <guid isPermaLink="false">9491 OpinionWay - Kea Partners - Les Echos - Radio Classique - 23 mars</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:49 +0000</pubDate>
     </item>
     <item>
@@ -7638,13 +7658,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:49 +0000</pubDate>
     </item>
     <item>
-      <title>9491 OpinionWay - Kea Partners - Les Echos - Radio Classique - 23 mars</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9491-opinionway-kea-partners-les-echos-radio-classique-23-mars.pdf</link>
+      <title>9492 Ipsos Le Parisien Aujourd'hui en France - France Info – Vague 10 - 23 mars</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9492-ipsos-le-parisien-aujourd-hui-en-france-france-info-vague-10-23-mars.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-23 11:06:21+00:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-23 14:24:07+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:49&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9491 OpinionWay - Kea Partners - Les Echos - Radio Classique - 23 mars</guid>
+      <guid isPermaLink="false">9492 Ipsos Le Parisien Aujourd'hui en France - France Info – Vague 10 - 23 mars</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:49 +0000</pubDate>
     </item>
     <item>
@@ -7838,16 +7858,6 @@
       <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
     </item>
     <item>
-      <title>9471 P Bva Orange et RTL Le 18 mars</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9471-p-bva-orange-et-rtl-le-18-mars.pdf</link>
-      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-17 17:49:33+01:00&lt;/li&gt;
-&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:46&lt;/li&gt;
-&lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9471 P Bva Orange et RTL Le 18 mars</guid>
-      <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
-    </item>
-    <item>
       <title>9470 RDP ifop PM 17 mars</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9470-rdp-ifop-pm-17-mars.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
@@ -7855,6 +7865,16 @@
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:46&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
       <guid isPermaLink="false">9470 RDP ifop PM 17 mars</guid>
+      <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>9471 P Bva Orange et RTL Le 18 mars</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9471-p-bva-orange-et-rtl-le-18-mars.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-17 17:49:33+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:46&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">9471 P Bva Orange et RTL Le 18 mars</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:46 +0000</pubDate>
     </item>
     <item>
@@ -8368,13 +8388,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:39 +0000</pubDate>
     </item>
     <item>
-      <title>9415 Avertissement</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9415-avertissement.pdf</link>
+      <title>9414 Cluster17-Ukraine</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9414-cluster17-ukraine.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-03-04 12:53:35+00:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-02-28 22:49:59+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:38&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9415 Avertissement</guid>
+      <guid isPermaLink="false">9414 Cluster17-Ukraine</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:38 +0000</pubDate>
     </item>
     <item>
@@ -8408,13 +8428,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:38 +0000</pubDate>
     </item>
     <item>
-      <title>9414 Cluster17-Ukraine</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9414-cluster17-ukraine.pdf</link>
+      <title>9415 Avertissement</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/mars/9415-avertissement.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-02-28 22:49:59+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-03-04 12:53:35+00:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:38&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9414 Cluster17-Ukraine</guid>
+      <guid isPermaLink="false">9415 Avertissement</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:38 +0000</pubDate>
     </item>
     <item>
@@ -8848,13 +8868,23 @@
       <pubDate>Fri, 08 Jul 2022 15:57:32 +0000</pubDate>
     </item>
     <item>
-      <title>9665  Sagis 2022 06 06 législatives Circ 5 Ré union</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9665-sagis-2022-06-06-legislatives-circ-5-re-union.pdf</link>
+      <title>9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9664-opinionway-kea-partners-les-echos-radio-classique-2-juin.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-06-07 09:57:55+04:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-06-02 07:45:39+00:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9665  Sagis 2022 06 06 législatives Circ 5 Ré union</guid>
+      <guid isPermaLink="false">9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</guid>
+      <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>9326 RDP Ifop PM 31 janvier</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9326-rdp-ifop-pm-31-janvier.pdf</link>
+      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-31 15:15:38+01:00&lt;/li&gt;
+&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
+&lt;/ul&gt;&lt;/span&gt;</description>
+      <guid isPermaLink="false">9326 RDP Ifop PM 31 janvier</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
@@ -8878,16 +8908,6 @@
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
-      <title>9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9664-opinionway-kea-partners-les-echos-radio-classique-2-juin.pdf</link>
-      <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-06-02 07:45:39+00:00&lt;/li&gt;
-&lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
-&lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9664 OpinionWay - Kea Partners - Les Echos - Radio Classique - 2 juin</guid>
-      <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
-    </item>
-    <item>
       <title>9661_ELABE_LEGISLATIVES 2022_Le 1er juin</title>
       <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9661-elabe-legislatives-2022-le-1er-juin.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
@@ -8898,13 +8918,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
-      <title>9326 RDP Ifop PM 31 janvier</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9326-rdp-ifop-pm-31-janvier.pdf</link>
+      <title>9665  Sagis 2022 06 06 législatives Circ 5 Ré union</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/juin/9665-sagis-2022-06-06-legislatives-circ-5-re-union.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-31 15:15:38+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-06-07 09:57:55+04:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:31&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9326 RDP Ifop PM 31 janvier</guid>
+      <guid isPermaLink="false">9665  Sagis 2022 06 06 législatives Circ 5 Ré union</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:31 +0000</pubDate>
     </item>
     <item>
@@ -9308,13 +9328,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
-      <title>9286 RDP Ifop PM</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9286-rdp-ifop-pm.pdf</link>
+      <title>9285 P cluster 17 Marianne</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9285-p-cluster-17-marianne.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-11 15:16:28+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-11 23:49:42+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:25&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9286 RDP Ifop PM</guid>
+      <guid isPermaLink="false">9285 P cluster 17 Marianne</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
@@ -9348,13 +9368,13 @@
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
-      <title>9285 P cluster 17 Marianne</title>
-      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9285-p-cluster-17-marianne.pdf</link>
+      <title>9286 RDP Ifop PM</title>
+      <link>http://www.commission-des-sondages.fr/notices/files/notices/2022/janvier/9286-rdp-ifop-pm.pdf</link>
       <description>&lt;span class="markdown prose dark:prose-invert contents"&gt;&lt;ul&gt;
-&lt;li&gt;date de création du fichier pdf : 2022-01-11 23:49:42+01:00&lt;/li&gt;
+&lt;li&gt;date de création du fichier pdf : 2022-01-11 15:16:28+01:00&lt;/li&gt;
 &lt;li&gt;date d'upload du fichier pdf : 2022-07-08 15:57:25&lt;/li&gt;
 &lt;/ul&gt;&lt;/span&gt;</description>
-      <guid isPermaLink="false">9285 P cluster 17 Marianne</guid>
+      <guid isPermaLink="false">9286 RDP Ifop PM</guid>
       <pubDate>Fri, 08 Jul 2022 15:57:25 +0000</pubDate>
     </item>
     <item>
